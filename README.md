@@ -56,3 +56,17 @@ const entry = sponsors['google'];
 | `scripts/convert.py` | Converts the raw CSV to normalised JSON |
 | `data/sponsors.json` | Normalised sponsor data (output) |
 | `data/meta.json` | SHA-256 hash, generation date, entry count |
+
+## Meta Schema
+
+`data/meta.json` records the last successful conversion run:
+
+```json
+{
+  "hash": "<sha256 of sponsors.json content>",
+  "generated_at": "YYYY-MM-DD",
+  "entry_count": 12345
+}
+```
+
+Raw URL: `https://raw.githubusercontent.com/kingpunk/uk-sponsor-data-public/main/data/meta.json`
